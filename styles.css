@@ -1,0 +1,37 @@
+.header {
+    background-color: blue;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 20px;
+    height: 40px;
+}
+
+.site-id{
+    margin: 0;
+}
+
+.main {
+    padding: 80px 20px;
+}
+
+.footer {
+    background-color: teal;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+}
+
+.nav-list {
+    list-style-type: none;
+    padding: 0;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.nav-bottom {
+    padding: 16px;
+}
+
